@@ -1,3 +1,7 @@
+### Version 1.7 Beta 1 ([git tag](https://github.com/romannurik/dashclock/tree/v1.7b1)) ###
+  * **NEW!** Material design update for settings
+  * Support for third-party extension hosts
+
 ### Version 1.6 ([issues](http://code.google.com/p/dashclock/issues/list?can=1&q=TargetRelease%3A1.6), [git tag](https://github.com/romannurik/dashclock/tree/v1.6)) ###
 _December 28, 2013_
   * **NEW!** Visibility and color customization options
