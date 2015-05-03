@@ -1,14 +1,18 @@
-### _I've installed DashClock. Now what?_ ###
+### _I'm getting error -505 when trying to install DashClock. What's up?_ ###
+If you're getting this error, you likely have another app installed that is trying to host DashClock extensions. DashClock 1.7 provides a new API to other apps to access extension information, so this issue should be resolved over time, as other apps update. In the short term, the only workaround is to uninstall any other apps that host DashClock extensions.
 
-If you're running Android 4.4, you may need to enable lock screen widgets by going to **Settings > Security** and checking **Enable widgets**. To add the widget to your Android 4.2+ device's lock screen, swipe to the left-most page of your lock screen and touch the "+" icon. Then, select "DashClock" to customize and add the widget. You can make this the primary lock screen widget, replacing the default clock, by first touching-and-holding it and then dragging it horizontally to the very rightmost position.
+### _I've installed DashClock. Now what?_ ###
+DashClock should appear in the list of home screen widgets, and can be customized after you drop the widget on your home screen.
 
 There are several ways to personalize the widget. During configuration, you have the option to add (by pressing the add button) and remove (by swiping horizontally) extensions, as well as re-order them using the drag handles on the left. You can also customize the widget's appearance and other settings by choosing the different configuration sections from the blue bar at the top of the configuration screen.
 
 Lastly, you can install third-party extensions by searching Google Play for "[dashclock extension](https://play.google.com/store/search?q=dashclock+extension)". After installing an extension, or an app that provides an extension, simply revisit DashClock's configuration screen and add the newly installed extension(s) using the familiar interface described above.
 
-### _I don't see DashClock in my list of lock screen widgets! Help!_ ###
+### _How do I use DashClock with my lock screen?_ ###
 
-This happens every now and then, and I'm not sure why. Try rebooting your device or uninstalling and reinstalling DashClock.
+Lock screen widgets are supported in Android versions 4.2, 4.3 and 4.4. Later versions do not support lock screen widgets. If you're running Android 4.4, you may need to specially enable lock screen widgets by going to **Settings > Security** and checking **Enable widgets**.
+
+On Nexus devices running Android 4.2 to 4.4, to add the widget to your lock screen, swipe to the left-most page of your lock screen and touch the "+" icon. Then, select "DashClock" to customize and add the widget. You can make this the primary lock screen widget, replacing the default clock, by first touching-and-holding it and then dragging it horizontally to the very rightmost position.
 
 ### _Why can't I install DashClock on my device?_ ###
 
