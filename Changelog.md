@@ -1,3 +1,6 @@
+### Version 1.7.1 Beta 1 ([git tag](https://github.com/romannurik/dashclock/tree/v1.7.1b1)) ###
+  * Bug fixes
+
 ### Version 1.7 ([git tag](https://github.com/romannurik/dashclock/tree/v1.7)) ###
   * **NEW!** Material design update for settings
   * Support for third-party extension hosts
