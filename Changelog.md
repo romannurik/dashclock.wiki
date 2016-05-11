@@ -1,3 +1,9 @@
+### Version 1.7.2 ([git tag](https://github.com/romannurik/dashclock/tree/v1.7.2)) ###
+_May 11, 2016_
+
+  * Fix for weather extension ([PR](https://github.com/romannurik/dashclock/pull/868) thanks to contributor ekchang!)
+  * Added Japanese translations ([PR](https://github.com/romannurik/dashclock/pull/864) thanks to contributor naofum!)
+
 ### Version 1.7.1 ([git tag](https://github.com/romannurik/dashclock/tree/v1.7.1)) ###
 _February 1, 2016_
   * Bug fixes
