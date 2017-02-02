@@ -18,6 +18,8 @@ The most sensitive permissions are:
 
 Because DashClock is mostly in maintenance mode and won't be receiving major updates, it's unlikely it'll be switched over to Android 6.0+ runtime permissions (i.e. permissions you grant upon using the specific feature).
 
+Because DashClock is open source, you can look at the source code to see exactly how this data is used.
+
 # Other apps can sometimes access extension data
 
 Each DashClock extension (including those bundled with DashClock) can choose to allow 3rd party apps to access their currently displayed information. Of the built-in extensions, only the **Weather** and **Next alarm** extensions allow access to their currently displayed information.
