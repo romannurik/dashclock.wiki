@@ -2,8 +2,8 @@
 
 DashClock uses a number of sensitive data permissions that you grant upon installation. Please note that:
 
-- This data is *accessed only when you add the relevant extensions* to your DashClock
-- This data is *never transmitted over the internet*
+- This data is **accessed only when you add the relevant extensions** to your DashClock
+- This data is **never transmitted over the internet**
 - This data is cached on the device to keep DashClock fast and responsive
 
 The most sensitive permissions are:
@@ -20,6 +20,6 @@ Because DashClock is mostly in maintenance mode and won't be receiving major upd
 
 # Other apps can sometimes access extension data
 
-Each DashClock extension (including those bundled with DashClock) can choose to allow 3rd party apps to access their currently displayed information. Of the built-in extensions, only the *Weather* and *Next alarm* extensions allow access to their currently displayed information.
+Each DashClock extension (including those bundled with DashClock) can choose to allow 3rd party apps to access their currently displayed information. Of the built-in extensions, only the **Weather** and **Next alarm** extensions allow access to their currently displayed information.
 
-DashClock offers an advanced setting titled "Allow other apps to see all extensions" that lets 3rd party apps access displayed information for ALL extensions. This setting is *off by default*.
+DashClock offers an advanced setting titled "Allow other apps to see all extensions" that lets 3rd party apps access displayed information for ALL extensions. This setting is **off by default**.
