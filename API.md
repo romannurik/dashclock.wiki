@@ -2,7 +2,7 @@
 
 The DashClock API is pretty easy to get started with:
 
-  1. Add DashClock to your `build.gradle`: <pre>com.google.android.apps.dashclock:dashclock-api:+</pre>
+  1. Add DashClock to your `build.gradle`: <pre>compile 'com.google.android.apps.dashclock:dashclock-api:+'</pre>
   1. Create a new service that extends the [DashClockExtension](http://api.dashclock.com/reference/com/google/android/apps/dashclock/api/DashClockExtension.html) class.
   1. Add the corresponding `<service>` tag to your `AndroidManifest.xml` file and add the required `<intent-filter>` and `<meta-data>` elements.
 
